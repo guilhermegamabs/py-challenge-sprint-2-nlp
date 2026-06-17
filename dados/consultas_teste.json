@@ -1,0 +1,137 @@
+{
+  "metadata": {
+    "descricao": "Conjunto de consultas-teste para avaliacao do modulo de consulta semantica da Sprint 2.",
+    "total_consultas": 18,
+    "categorias": ["literal", "operador", "en_abreviacao", "coloquial", "filtro_numerico"],
+    "metrica": "Precision@k e Recall@k para k=1,3,5",
+    "data": "2026-05-23"
+  },
+  "consultas": [
+    {
+      "id": "Q01",
+      "categoria": "literal",
+      "query": "motor monofasico W22 3 CV",
+      "ids_relevantes": ["MT-001"],
+      "comentario": "Termos exatos do cadastro - exact-match baseline."
+    },
+    {
+      "id": "Q02",
+      "categoria": "literal",
+      "query": "motor trifasico 30 CV 2 polos",
+      "ids_relevantes": ["MT-003"],
+      "comentario": "Especificacao tecnica completa."
+    },
+    {
+      "id": "Q03",
+      "categoria": "literal",
+      "query": "motor de ima permanente WMagnet",
+      "ids_relevantes": ["MT-007"],
+      "comentario": "Modelo especifico, nao W22."
+    },
+    {
+      "id": "Q04",
+      "categoria": "operador",
+      "query": "motor da area 3",
+      "ids_relevantes": ["MT-002", "MT-003", "MT-006"],
+      "comentario": "Exemplo literal do enunciado da Sprint 2."
+    },
+    {
+      "id": "Q05",
+      "categoria": "operador",
+      "query": "motor da linha de producao A",
+      "ids_relevantes": ["MT-001", "MT-007"],
+      "comentario": "Filtro por localizacao parcial."
+    },
+    {
+      "id": "Q06",
+      "categoria": "operador",
+      "query": "motor da bomba centrifuga",
+      "ids_relevantes": ["MT-001"],
+      "comentario": "Operador descreve aplicacao, nao TAG."
+    },
+    {
+      "id": "Q07",
+      "categoria": "operador",
+      "query": "motor do compressor principal",
+      "ids_relevantes": ["MT-002"],
+      "comentario": "Aplicacao + descritor."
+    },
+    {
+      "id": "Q08",
+      "categoria": "operador",
+      "query": "motor do moinho",
+      "ids_relevantes": ["MT-005"],
+      "comentario": "Aplicacao pesada."
+    },
+    {
+      "id": "Q09",
+      "categoria": "filtro_numerico",
+      "query": "equipamento de 220V com maior temperatura",
+      "ids_relevantes": ["MT-008", "MT-003", "MT-002"],
+      "comentario": "Exemplo literal do enunciado. MT-008 89C, MT-003 81C, MT-002 72C, todos 220V."
+    },
+    {
+      "id": "Q10",
+      "categoria": "filtro_numerico",
+      "query": "motor mais potente da planta",
+      "ids_relevantes": ["MT-005"],
+      "comentario": "75 CV / 55 kW = maior."
+    },
+    {
+      "id": "Q11",
+      "categoria": "filtro_numerico",
+      "query": "motor de baixa rotacao 6 polos",
+      "ids_relevantes": ["MT-006"],
+      "comentario": "6 polos = ~1155 rpm."
+    },
+    {
+      "id": "Q12",
+      "categoria": "en_abreviacao",
+      "query": "3 HP single phase electric motor",
+      "ids_relevantes": ["MT-001"],
+      "comentario": "Multilingual + abreviacao HP."
+    },
+    {
+      "id": "Q13",
+      "categoria": "en_abreviacao",
+      "query": "high efficiency IE3 motor 30 HP",
+      "ids_relevantes": ["MT-003"],
+      "comentario": "Classificacao IE3 em EN."
+    },
+    {
+      "id": "Q14",
+      "categoria": "en_abreviacao",
+      "query": "permanent magnet motor IPM",
+      "ids_relevantes": ["MT-007"],
+      "comentario": "Abreviacao tecnica IPM."
+    },
+    {
+      "id": "Q15",
+      "categoria": "coloquial",
+      "query": "motor que esta esquentando muito",
+      "ids_relevantes": ["MT-008", "MT-003"],
+      "comentario": "Linguagem coloquial - temperatura elevada (>80C)."
+    },
+    {
+      "id": "Q16",
+      "categoria": "coloquial",
+      "query": "motor pequeno da esteira",
+      "ids_relevantes": ["MT-004"],
+      "comentario": "Adjetivo coloquial + aplicacao."
+    },
+    {
+      "id": "Q17",
+      "categoria": "coloquial",
+      "query": "motor da agua gelada",
+      "ids_relevantes": ["MT-006"],
+      "comentario": "Descricao coloquial do sistema."
+    },
+    {
+      "id": "Q18",
+      "categoria": "coloquial",
+      "query": "motor de uma fase",
+      "ids_relevantes": ["MT-001"],
+      "comentario": "Sinonimo coloquial de monofasico."
+    }
+  ]
+}
